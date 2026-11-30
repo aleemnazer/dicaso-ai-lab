@@ -14,6 +14,7 @@ const NAV_LINKS: readonly NavLink[] = [
   { href: "/projects", label: "Projects" },
   { href: "/leads", label: "Leads" },
   { href: "/history", label: "History" },
+  { href: "/contact", label: "Contact" },
 ];
 
 const FOCUS_RING =
